@@ -78,6 +78,18 @@ The value of a claim in this section should be a valid email address.
 <dt>Business</dt><dd></dd>
 </dl>
 
+## Fingerprints
+
+The value of a claim in this section are fingerprints of public keys associated with the nym, but which are not included in the nym's credentials.
+
+### Allowed types:
+
+<dl>
+<dt>OTR</dt><dd></dd>
+<dt>PGP</dt><dd></dd>
+<dt>SSL</dt><dd></dd>
+</dl>
+
 ## Name
 
 The value of a claim in this section should be a human-friendly name.
