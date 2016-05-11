@@ -12,4 +12,4 @@ Most of the definitions are primarily intended for internal opentxs use. Claim m
 
 ## Claims and Verifications
 
-[Contact data reference](opentxs-contact-data)
+[Contact data reference](Contact-Data)
