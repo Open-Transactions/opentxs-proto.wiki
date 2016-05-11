@@ -56,28 +56,6 @@ The value of a claim in this section is free-form text which should be used to e
 <dt>Professional</dt><dd></dd>
 </dl>
 
-## Bitmessage
-
-The value of a claim in this section should be a valid Bitmessage address.
-
-### Allowed types:
-
-<dl>
-<dt>Personal</dt><dd></dd>
-<dt>Business</dt><dd></dd>
-</dl>
-
-## Email
-
-The value of a claim in this section should be a valid email address.
-
-### Allowed types:
-
-<dl>
-<dt>Personal</dt><dd></dd>
-<dt>Business</dt><dd></dd>
-</dl>
-
 ## Fingerprints
 
 The value of a claim in this section are fingerprints of public keys associated with the nym, but which are not included in the nym's credentials.
@@ -88,6 +66,19 @@ The value of a claim in this section are fingerprints of public keys associated 
 <dt>OTR</dt><dd></dd>
 <dt>PGP</dt><dd></dd>
 <dt>SSL</dt><dd></dd>
+</dl>
+
+## Messaging
+
+The value of a claim in this section should be an identifier used by the specified messaging method.
+
+### Allowed types:
+
+<dl>
+<dt>Bitmessage</dt><dd></dd>
+<dt>Email</dt><dd></dd>
+<dt>OT</dt><dd></dd>
+<dt>Phone</dt><dd></dd>
 </dl>
 
 ## Name
@@ -102,24 +93,6 @@ The value of a claim in this section should be a human-friendly name.
 <dt>Nickname</dt><dd></dd>
 </dl>
 
-## Opentxs
-
-The value of a claim in this section should be an opentxs server id where the nym is registered and capable of receiving messages.
-
-<dl>
-<dt>Personal</dt><dd></dd>
-<dt>Business</dt><dd></dd>
-</dl>
-
-## Phone
-
-The value of a claim in this section should be properly-formatted phone number.
-
-<dl>
-<dt>Personal</dt><dd></dd>
-<dt>Business</dt><dd></dd>
-</dl>
-
 ## Profile
 
 The value of a claim in this section should be user or profile name on the designated network or web site.
@@ -132,7 +105,7 @@ The value of a claim in this section should be user or profile name on the desig
 
 ## Relationships
 
-The value of a claim in this section should be a valid nym id which is connected to the claimint via the specified relationship.
+The value of a claim in this section should be a valid nym id which is connected to the claimant via the specified relationship.
 
 <dl>
 <dt>Parent</dt><dd></dd>
@@ -146,7 +119,7 @@ The value of a claim in this section should be a valid nym id which is connected
 
 ## URL
 
-The value of a claim in this section should be a valid URI associated with the claimaint.
+The value of a claim in this section should be a valid URI associated with the claimant.
 
 <dl>
 <dt>Personal</dt><dd></dd>
